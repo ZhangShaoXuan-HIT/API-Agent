@@ -24,6 +24,7 @@ echo "SQLALCHEMY_DATABASE_URL = \"sqlite:///./test_results.db\"" > .env
 uvicorn main:app --reload --port 8000
 
 2.触发测试
+
 curl -X POST "http://localhost:8000/test" \
 -H "Content-Type: application/json" \
 -d '{
